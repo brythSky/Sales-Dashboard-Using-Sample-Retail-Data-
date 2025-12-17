@@ -16,7 +16,7 @@ This dashboard analyzes sales performance by product category, customer demograp
 - Defining objectives and key questions.
 - Verify data by checking the completeness, identifying important columns, and spotting anomalies or inconsistencies.
 - Calculate additional metrics such as average price per unit and create a new column based on conditional age groups.
-- Cross-check result calculations and ceate KPIs and charts that aligns with the objectives and questions.
+- Cross-check result calculations and ceate KPIs and visualizations that aligns with the objectives and defined questions.
 
 ## Dashboard
 ![Dashboard Screenshot](https://github.com/brythSky/Sales-Dashboard-Using-Sample-Retail-Data-/blob/main/Screenshot%202025-12-18%20015552.png?raw=true)
